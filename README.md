@@ -5,7 +5,6 @@ A modern, scalable cloud file storage application built with **AWS serverless ar
 ## 🌟 Live Demo & Links
 
 - **🌐 Live Application**: [https://storeit-cloud-drive.vercel.app/](https://storeit-cloud-drive.vercel.app/)
-- **📁 GitHub Repository**: [https://github.com/pardeep1916P/StoreIt](https://github.com/pardeep1916P/StoreIt)
 
 ## 🏗️ Architecture
 
@@ -52,32 +51,6 @@ graph LR
 
 ## 🚀 Getting Started
 
-### Prerequisites
-- Node.js 18+
-- AWS Account
-- Git
-
-### Quick Start
-```bash
-# Clone repository
-git clone https://github.com/pardeep1916P/StoreIt.git
-cd StoreIt
-
-# Install dependencies
-npm install
-
-# Configure environment variables
-cp .env.example .env.local
-
-# Start development
-npm run dev
-```
-
-## 📝 License
-
-MIT License
-
----
 
 **⭐ Star this repository if you find it helpful!**
 
